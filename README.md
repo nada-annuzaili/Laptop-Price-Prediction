@@ -6,7 +6,7 @@ A Machine Learning project that predicts laptop prices based on hardware specifi
 ## App Preview
 
 <p align="center">
-  <img src="screenshots/laptop-price-predictor.webp" width="280" alt="Laptop Price Predictor Flutter Interface">
+  <img src="screenshots/laptop price predictor.png" width="280" alt="Laptop Price Predictor App">
 </p>
 
 *Flutter interface preview. The Flutter source code is not included in this repository.*
