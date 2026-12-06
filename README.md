@@ -167,7 +167,7 @@ The dataset is used for educational and machine learning purposes.
 ## معاينة التطبيق
 
 <p align="center">
-  <img src="screenshots/laptop-price-predictor.webp" width="280" alt="واجهة تطبيق التنبؤ بأسعار اللابتوبات">
+  <img src="screenshots/laptop price predictor.png" width="280" alt="واجهة تطبيق التنبؤ بأسعار اللابتوبات">
 </p>
 
 *معاينة لواجهة التطبيق المصممة باستخدام Flutter. الكود المصدري لتطبيق Flutter غير متوفر ضمن هذا المستودع.*
